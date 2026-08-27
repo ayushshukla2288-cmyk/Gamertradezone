@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GamerTradeZone</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial,sans-serif;
+}
+
+body{
+  background:#050505;
+  color:white;
+  overflow-x:hidden;
+}
+
+header{
+  position:sticky;
+  top:0;
+  z-index:10;
+  padding:18px 7%;
+  background:rgba(5,5,5,.95);
+  border-bottom:1px solid #222;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  font-size:25px;
+  font-weight:bold;
+  color:#ff2020;
+  text-shadow:0 0 15px #ff2020;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:20px;
+  font-weight:bold;
+}
+
+nav a:hover{
+  color:#ff2020;
+}
+
+.hero{
+  min-height:80vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:40px 20px;
+  background:
+  radial-gradient(circle at center,#3b0000 0%,#100000 30%,#050505 70%);
+}
+
+.hero h1{
+  font-size:clamp(45px,10vw,90px);
+  color:#fff;
+  text-shadow:0 0 15px #ff0000,0 0 40px #ff0000;
+}
+
+.hero h1 span{
+  color:#ff2020;
+}
+
+.hero p{
+  margin:20px auto;
+  max-width:650px;
+  color:#bbb;
+  font-size:18px;
+}
+
+.btn{
+  display:inline-block;
+  padding:14px 28px;
+  margin-top:15px;
+  border-radius:8px;
+  background:#ff1717;
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+  box-shadow:0 0 20px #ff1717;
+  transition:.3s;
+}
+
+.btn:hover{
+  transform:scale(1.08);
+  box-shadow:0 0 35px #ff1717;
+}
+
+section{
+  padding:70px 7%;
+}
+
+.title{
+  text-align:center;
+  font-size:38px;
+  margin-bottom:35px;
+  color:#ff3030;
+  text-shadow:0 0 15px #ff0000;
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:linear-gradient(145deg,#151515,#080808);
+  border:1px solid #292929;
+  border-radius:15px;
+  padding:25px;
+  text-align:center;
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+  border-color:#ff2020;
+  box-shadow:0 0 25px rgba(255,0,0,.35);
+}
+
+.card .icon{
+  font-size:50px;
+  margin-bottom:15px;
+}
+
+.card h3{
+  margin-bottom:10px;
+}
+
+.price{
+  color:#ff3333;
+  font-size:23px;
+  font-weight:bold;
+  margin:15px;
+}
+
+.trade{
+  background:#0c0c0c;
+  border-top:1px solid #222;
+  border-bottom:1px solid #222;
+}
+
+footer{
+  text-align:center;
+  padding:30px;
+  background:#020202;
+  color:#777;
+}
+
+.glow{
+  animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+  0%,100%{text-shadow:0 0 10px red;}
+  50%{text-shadow:0 0 30px red,0 0 50px red;}
+}
+
+@media(max-width:600px){
+  header{
+    flex-direction:column;
+    gap:12px;
+  }
+
+  nav a{
+    margin:0 7px;
+    font-size:14px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">⚡ GAMERTRADEZONE</div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#trades">Trades</a>
+    <a href="#items">Items</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div>
+    <h1 class="glow">GAMER<span>TRADE</span>ZONE</h1>
+
+    <p>
+      Welcome to the ultimate gaming trading zone.
+      Trade your favorite game items and discover amazing deals.
+    </p>
+
+    <a href="#trades" class="btn">🔥 START TRADING</a>
+  </div>
+</section>
+
+<section id="items">
+  <h2 class="title">🔥 POPULAR ITEMS</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="icon">🦊</div>
+      <h3>Kitsune</h3>
+      <p>Mythical Game Item</p>
+      <div class="price">₹660</div>
+      <a class="btn" href="#trades">Trade</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">🐘</div>
+      <h3>Yeti</h3>
+      <p>Rare Game Item</p>
+      <div class="price">₹120</div>
+      <a class="btn" href="#trades">Trade</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">☠️</div>
+      <h3>Venom</h3>
+      <p>Legendary Game Item</p>
+      <div class="price">₹20</div>
+      <a class="btn" href="#trades">Trade</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">🦣</div>
+      <h3>Mammoth</h3>
+      <p>Legendary Game Item</p>
+      <div class="price">₹10</div>
+      <a class="btn" href="#trades">Trade</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="trade" id="trades">
+  <h2 class="title">⚡ TRADE ZONE</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="icon">🤝</div>
+      <h3>Safe Trading</h3>
+      <p>Find players and arrange your trade safely.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">💎</div>
+      <h3>Rare Items</h3>
+      <p>Discover rare and valuable gaming items.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🔥</div>
+      <h3>Crazy Deals</h3>
+      <p>Check out the latest deals and offers.</p>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  © 2026 GamerTradeZone | Gaming • Trading • Community
+</footer>
+
+</body>
+  </html>
